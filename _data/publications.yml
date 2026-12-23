@@ -23,6 +23,20 @@
 
 # ------------------------------- 2026 -------------------------------
 - year: 2026
+  date: '2026-12-15'
+  title: 'Direct Noise Prediction for Industrial Anomaly Detection via Diffusion-Inspired Training'
+  area: 'USE'
+  authors: 'Ujae Choi, Heechul Lim, <strong>Haeyun Lee<sup>†</sup></strong>, Kang-Wook Chon<sup>†</sup>'
+  venue: 'Neurocomputing'
+  metrics: 'SCIE'
+  note: '†Corresponding authors'
+  doi: '10.1016/j.neucom.2026.136052'
+  thumb: '/assets/img/pubs/2026_NEUCOM.png'
+  tags: ['Anomaly Detection', 'Diffusion']
+  links:
+    - { label: 'Paper', url: 'https://doi.org/10.1016/j.neucom.2026.136052' }
+
+- year: 2026
   date: '2026-12-01'
   title: 'SFXGraph: Causal-Compositional Graph Learning for Stylized Sound Effects in Webtoons'
   authors: 'Sakang Hong, <strong>Haeyun Lee</strong>, Gunha Hong, Jinyoung Jung, Sanga Ahn, Kyungsu Lee'
